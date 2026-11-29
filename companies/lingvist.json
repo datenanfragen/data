@@ -1,0 +1,21 @@
+{
+    "slug": "lingvist",
+    "relevant-countries": [
+        "all"
+    ],
+    "categories": [
+        "school"
+    ],
+    "name": "FlowMind Technology Inc.",
+    "runs": [
+        "Lingvist"
+    ],
+    "address": "300 Delaware Avenue\nSuite 210-2207\nWilmington, DE 19801\nUnited States",
+    "email": "langlearn08@gmail.com",
+    "web": "https://lingvist.com",
+    "sources": [
+        "https://lingvist.com/privacy-policy/",
+        "https://github.com/datenanfragen/data/pull/2815"
+    ],
+    "quality": "verified"
+}
