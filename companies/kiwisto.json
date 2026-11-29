@@ -1,5 +1,5 @@
 {
-    "slug": "kiwisto-gmbh-co-kg",
+    "slug": "kiwisto",
     "relevant-countries": [
         "de"
     ],
@@ -9,7 +9,8 @@
     "name": "Kiwisto GmbH & Co. KG",
     "address": "Am Zollstock 12\n32816 Schieder-Schwalenberg\nDeutschland",
     "phone": "+49 5284 9438700",
-    "fax": "info@kiwisto.de",
+    "email": "info@kiwisto.de",
+    "web": "https://www.kiwisto.de/",
     "sources": [
         "https://www.kiwisto.de/Shopservice/Datenschutzerklaerung/",
         "https://github.com/datenanfragen/data/pull/2838"
