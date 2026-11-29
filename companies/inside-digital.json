@@ -6,6 +6,7 @@
     "categories": [
         "entertainment"
     ],
+    "name": "Inside-Digital",
     "address": "c/o beebuzz media GmbH\nMarie-Curie-Straße 3\n50321 Brühl\nDeutschland",
     "phone": "+49 2232 5044660",
     "email": "datenschutz@inside-digital.de",
@@ -15,6 +16,5 @@
         "https://github.com/datenanfragen/data/pull/2845"
     ],
     "suggested-transport-medium": "email",
-    "quality": "verified",
-    "name": "Inside-Digital"
+    "quality": "verified"
 }
