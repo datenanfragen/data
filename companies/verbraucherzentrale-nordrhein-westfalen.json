@@ -1,16 +1,21 @@
 {
-    "slug": "verbraucherzentrale-nordrhein-westfalen-e-v",
+    "slug": "verbraucherzentrale-nordrhein-westfalen",
     "relevant-countries": [
         "de"
     ],
+    "categories": [
+        "nonprofit"
+    ],
     "name": "Verbraucherzentrale Nordrhein-Westfalen e.V.",
-    "address": "Mintropstr. 27\n40215 Düsseldorf\nDeutschland",
-    "phone": "+49 211 38090",
-    "fax": "+49 211 3809216",
+    "address": "Helmholtzstraße 19\n40215 Düsseldorf\nDeutschland",
+    "phone": "+49 211 913801000",
+    "fax": "+49 211 913801216",
     "email": "datenschutz@verbraucherzentrale.nrw",
+    "web": "https://www.verbraucherzentrale.nrw",
     "sources": [
         "https://www.verbraucherzentrale.nrw/datenschutz",
         "https://github.com/datenanfragen/data/pull/2814"
     ],
+    "suggested-transport-medium": "email",
     "quality": "verified"
 }
