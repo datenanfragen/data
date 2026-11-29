@@ -1,0 +1,23 @@
+{
+    "slug": "expert-de",
+    "relevant-countries": [
+        "de"
+    ],
+    "categories": [
+        "commerce"
+    ],
+    "name": "expert e-Commerce GmbH",
+    "runs": [
+        "expert.de"
+    ],
+    "address": "Bayernstr. 4\n30855 Langenhagen\nDeutschland",
+    "phone": "+49 511 78080",
+    "email": "datenschutz@expert.de",
+    "web": "https://www.expert.de",
+    "sources": [
+        "https://www.expert.de/Footer/Website/Datenschutzerklaerung",
+        "https://github.com/datenanfragen/data/pull/2810"
+    ],
+    "suggested-transport-medium": "email",
+    "quality": "verified"
+}
