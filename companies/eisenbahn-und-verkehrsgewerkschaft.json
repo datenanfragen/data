@@ -1,14 +1,16 @@
 {
-    "slug": "eisenbahn-und-verkehrsgewerkschaft-evg",
+    "slug": "eisenbahn-und-verkehrsgewerkschaft",
     "relevant-countries": [
         "de"
     ],
     "name": "Eisenbahn- und Verkehrsgewerkschaft (EVG)",
     "address": "Weilburger Straße 24\n60326 Frankfurt am Main\nDeutschland",
     "email": "datenschutz@evg-online.org",
+    "web": "https://www.evg-online.org/",
     "sources": [
         "https://www.evg-online.org/datenschutz/",
         "https://github.com/datenanfragen/data/pull/2820"
     ],
+    "suggested-transport-medium": "email",
     "quality": "verified"
 }
