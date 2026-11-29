@@ -8,13 +8,17 @@
     ],
     "name": "LinkRadQuadrat GmbH",
     "runs": [
-        "staterabikes.de"
+        "STATERA Bikes"
     ],
-    "address": "c./o. Vitali Sobnin, \nEugen Klaussner Strasse 18,\n77723 Gengenbach\nDeutschland",
+    "address": "Eugen Klaussner Strasse 18\n77723 Gengenbach\nDeutschland",
+    "phone": "+49 7803 926480",
+    "fax": "+49 7803 92648290",
     "email": "ds-link-gengenbach@die-dsb-gmbh.de",
     "sources": [
         "https://www.staterabikes.de/rechtliches/datenschutz/",
+        "https://www.staterabikes.de/rechtliches/impressum/",
         "https://github.com/datenanfragen/data/pull/2809"
     ],
+    "suggested-transport-medium": "email",
     "quality": "verified"
 }
