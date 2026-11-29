@@ -1,0 +1,21 @@
+{
+    "slug": "disroot",
+    "relevant-countries": [
+        "all"
+    ],
+    "categories": [
+        "nonprofit",
+        "telecommunication"
+    ],
+    "name": "Stichting Disroot.org",
+    "address": "Oeverwalweg 278\n1349JC Almere\nThe Netherlands",
+    "email": "data.protection.officer@disroot.org",
+    "web": "https://disroot.org/",
+    "sources": [
+        "https://disroot.org/privacy_policy",
+        "https://www.kvk.nl/bestellen/#/69988099",
+        "https://github.com/datenanfragen/data/pull/2830"
+    ],
+    "suggested-transport-medium": "email",
+    "quality": "verified"
+}
