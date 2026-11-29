@@ -1,5 +1,5 @@
 {
-    "slug": "verbraucherzentrale-th-ringen",
+    "slug": "verbraucherzentrale-thueringen",
     "relevant-countries": [
         "de"
     ],
@@ -8,9 +8,11 @@
     "phone": "+49 361 555140",
     "fax": "+49 361 5551440",
     "email": "datenschutz@vzth.de",
+    "web": "https://www.vzth.de",
     "sources": [
         "https://www.vzth.de/datenschutz",
         "https://github.com/datenanfragen/data/pull/2812"
     ],
+    "suggested-transport-medium": "email",
     "quality": "verified"
 }
