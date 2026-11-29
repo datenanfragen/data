@@ -1,0 +1,16 @@
+{
+    "slug": "tp-link-de",
+    "relevant-countries": [
+        "de"
+    ],
+    "name": "TP-Link Deutschland GmbH",
+    "address": "Niederkasseler Lohweg 175\n40547 Düsseldorf\nDeutschland",
+    "phone": "+49 211 8755100",
+    "email": "info@tp-link.com",
+    "web": "https://www.tp-link.com/de/",
+    "sources": [
+        "https://privacy.tp-link.com/web/official/privacy-policy?region=DE",
+        "https://github.com/datenanfragen/data/pull/2837"
+    ],
+    "quality": "verified"
+}
