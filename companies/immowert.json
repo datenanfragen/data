@@ -1,0 +1,17 @@
+{
+    "slug": "immowert",
+    "relevant-countries": [
+        "de"
+    ],
+    "name": "IMMOWERT GmbH",
+    "address": "Franziskanerplatz 3\n86836 Klosterlechfeld\nDeutschland",
+    "phone": "+49 176 64738675",
+    "email": "dataprotection@immowert.de",
+    "web": "https://www.immowert.de",
+    "sources": [
+        "https://www.immowert.de/datenschutzerklaerung/",
+        "https://github.com/datenanfragen/data/pull/2833"
+    ],
+    "suggested-transport-medium": "email",
+    "quality": "verified"
+}
