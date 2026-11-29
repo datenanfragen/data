@@ -1,0 +1,17 @@
+{
+    "slug": "aeroplan",
+    "relevant-countries": [
+        "all"
+    ],
+    "categories": [
+        "travel"
+    ],
+    "name": "Aeroplan",
+    "address": "Aeroplan Datenschutzbeauftragter,\nPostfach 23000,\nBahnhof Pointe-Claire-Dorval,\nPointe-Claire, QC H9Y 1K2",
+    "email": "AeroplanPrivacy@aircanada.ca",
+    "suggested-transport-medium": "email",
+    "quality": "verified",
+    "sources": [
+        "https://github.com/datenanfragen/data/pull/3943"
+    ]
+}
