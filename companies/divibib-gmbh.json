@@ -1,0 +1,25 @@
+{
+    "slug": "divibib-gmbh",
+    "relevant-countries": [
+        "de",
+        "at"
+    ],
+    "categories": [
+        "entertainment"
+    ],
+    "name": "divibib GmbH",
+    "runs": [
+        "Onleihe"
+    ],
+    "address": "c/o Barton & Bluhm KG\nEschenallee 32\n14050 Berlin\nDeutschland",
+    "phone": "+49 7121 144280",
+    "fax": "+49 7121 1478899",
+    "email": "datenschutz@ekz.de",
+    "web": "https://www.divibib.com/",
+    "sources": [
+        "https://hilfe.onleihe.de/allgemeine-datenschutzerklaerung-der-onleihe-3-0/c-4315",
+        "https://github.com/datenanfragen/data/pull/2831"
+    ],
+    "suggested-transport-medium": "email",
+    "quality": "verified"
+}
