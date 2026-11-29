@@ -1,5 +1,5 @@
 {
-    "slug": "openkreishaus-lkleer",
+    "slug": "landkreis-leer",
     "relevant-countries": [
         "de"
     ],
@@ -7,13 +7,13 @@
         "public body"
     ],
     "name": "Landkreis Leer",
-    "address": "Bergmannstraße 37\n26789 Leer",
-    "phone": "0491 926 - 0",
-    "fax": "0491 926 – 13 88",
+    "address": "Bergmannstraße 37\n26789 Leer\nDeutschland",
+    "phone": "+49 491 9260",
+    "fax": "+49 491 9261388",
     "email": "datenschutzbeauftragter@lkleer.de",
-    "web": "https://openkreishaus.lkleer.de",
+    "web": "https://www.landkreis-leer.de/",
     "sources": [
-        "https://openkreishaus.lkleer.de/datenschutzerklaerung",
+        "https://www.landkreis-leer.de/Kurzmen%C3%BC/Datenschutz/",
         "https://github.com/datenanfragen/data/pull/2829"
     ],
     "suggested-transport-medium": "email",
