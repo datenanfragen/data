@@ -1,0 +1,19 @@
+{
+    "slug": "verbraucherzentrale-bayern",
+    "relevant-countries": [
+        "de"
+    ],
+    "categories": [
+        "nonprofit"
+    ],
+    "name": "Verbraucherzentrale Bayern e. V.",
+    "address": "Mozartstraße 9\n80336 München\nDeutschland",
+    "phone": "+49 89 5527940",
+    "email": "info@verbraucherzentrale.bayern",
+    "web": "https://www.verbraucherzentrale.bayern",
+    "sources": [
+        "https://www.verbraucherzentrale.bayern/datenschutz-119524",
+        "https://github.com/datenanfragen/data/pull/2813"
+    ],
+    "quality": "verified"
+}
