@@ -1,0 +1,20 @@
+{
+    "slug": "voxenergie",
+    "relevant-countries": [
+        "de"
+    ],
+    "categories": [
+        "utility"
+    ],
+    "name": "voxenergie GmbH",
+    "address": "Großbeerenstr. 2-10\n12107 Berlin\nDeutschland",
+    "phone": "+49 30 290279999",
+    "email": "datenschutz@voxenergie.de",
+    "web": "https://www.voxenergie.de/",
+    "sources": [
+        "https://www.voxenergie.de/wp-content/uploads/2025/11/vox_Datenschutzhinweise_26112025.pdf",
+        "https://github.com/datenanfragen/data/pull/2839"
+    ],
+    "suggested-transport-medium": "email",
+    "quality": "verified"
+}
