@@ -1,0 +1,21 @@
+{
+    "slug": "landkreis-leer",
+    "relevant-countries": [
+        "de"
+    ],
+    "categories": [
+        "public body"
+    ],
+    "name": "Landkreis Leer",
+    "address": "Bergmannstraße 37\n26789 Leer\nDeutschland",
+    "phone": "+49 491 9260",
+    "fax": "+49 491 9261388",
+    "email": "datenschutzbeauftragter@lkleer.de",
+    "web": "https://www.landkreis-leer.de/",
+    "sources": [
+        "https://www.landkreis-leer.de/Kurzmen%C3%BC/Datenschutz/",
+        "https://github.com/datenanfragen/data/pull/2829"
+    ],
+    "suggested-transport-medium": "email",
+    "quality": "verified"
+}
