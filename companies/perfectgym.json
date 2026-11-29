@@ -1,0 +1,17 @@
+{
+    "slug": "perfectgym",
+    "relevant-countries": [
+        "all"
+    ],
+    "name": "Perfect Gym Solutions S.A.",
+    "address": "ul. Klimczaka 1\n02-797 Warszawa\nPoland",
+    "phone": "+48 22 307 34 04",
+    "email": "dpo@perfectgym.com",
+    "web": "https://www.perfectgym.com/",
+    "sources": [
+        "https://www.perfectgym.com/en/information-obligation",
+        "https://github.com/datenanfragen/data/pull/2834"
+    ],
+    "suggested-transport-medium": "email",
+    "quality": "verified"
+}
