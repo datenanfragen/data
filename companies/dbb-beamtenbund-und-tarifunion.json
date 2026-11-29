@@ -4,11 +4,15 @@
         "de"
     ],
     "name": "dbb beamtenbund und tarifunion",
-    "address": "c./o. Dienstleistungszentrum West\nDreizehnmorgenweg 36\n53175 Bonn\nDeutschland",
+    "address": "Friedrichstraße 169\n10117 Berlin\nDeutschland",
+    "phone": "+49 30 408140",
+    "fax": "+49 30 40814999",
     "email": "datenschutz@dbb.de",
+    "web": "https://www.dbb.de",
     "sources": [
         "https://www.dbb.de/datenschutz.html",
         "https://github.com/datenanfragen/data/pull/2823"
     ],
+    "suggested-transport-medium": "email",
     "quality": "verified"
 }
