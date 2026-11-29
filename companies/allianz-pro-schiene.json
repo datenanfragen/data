@@ -1,0 +1,16 @@
+{
+    "slug": "allianz-pro-schiene",
+    "relevant-countries": [
+        "de"
+    ],
+    "name": "Allianz pro Schiene e.V.",
+    "address": "Reinhardtstraße 31\n10117 Berlin\nDeutschland",
+    "phone": "+49 30 24625990",
+    "email": "info@allianz-pro-schiene.de",
+    "web": "https://www.allianz-pro-schiene.de",
+    "sources": [
+        "https://www.allianz-pro-schiene.de/datenschutz/",
+        "https://github.com/datenanfragen/data/pull/2822"
+    ],
+    "quality": "verified"
+}
