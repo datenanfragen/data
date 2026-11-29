@@ -1,0 +1,17 @@
+{
+    "slug": "gewerkschaft-deutscher-lokomotivfuehrer",
+    "relevant-countries": [
+        "de"
+    ],
+    "name": "Gewerkschaft Deutscher Lokomotivführer (GDL)",
+    "address": "Baumweg 45\n60316 Frankfurt am Main\nDeutschland",
+    "phone": "+49 69 4057099",
+    "email": "datenschutzbeauftragter@gdl.de",
+    "web": "https://www.gdl.de",
+    "sources": [
+        "https://www.gdl.de/datenschutz/",
+        "https://github.com/datenanfragen/data/pull/2821"
+    ],
+    "suggested-transport-medium": "email",
+    "quality": "verified"
+}
