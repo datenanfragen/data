@@ -1,0 +1,21 @@
+{
+    "slug": "impp",
+    "relevant-countries": [
+        "de"
+    ],
+    "categories": [
+        "public body"
+    ],
+    "name": "Institut für medizinische und pharmazeutische Prüfungsfragen -Rechtsfähige Anstalt des öffentlichen Rechts-",
+    "address": "Rheinstraße 4 F\n55116 Mainz",
+    "phone": "+49 6131 28130",
+    "fax": "+49 6131 2813800",
+    "email": "info@impp.de",
+    "web": "http://www.impp.de/",
+    "sources": [
+        "https://www.impp.de/%C3%BCber-uns/kontakt/impressum",
+        "https://github.com/datenanfragen/data/pull/3947"
+    ],
+    "suggested-transport-medium": "email",
+    "quality": "verified"
+}
