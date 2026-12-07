@@ -1,0 +1,19 @@
+{
+    "slug": "suressedirektbank",
+    "relevant-countries": [
+        "de"
+    ],
+    "categories": [
+        "finance"
+    ],
+    "name": "Suresse Direkt Bank",
+    "address": "c/o Open Bank, S.A.\nGuldensporenpark 81\n9820 Merelbeke-Melle\nBelgium",
+    "phone": "+49 800 1001878",
+    "email": "dataprotection@suressedirektbank.de",
+    "web": "https://www.suressedirektbank.de",
+    "sources": [
+        "https://www.suressedirektbank.de/de/datenschutzhinweise"
+    ],
+    "suggested-transport-medium": "email",
+    "quality": "verified"
+}
