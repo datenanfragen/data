@@ -6,17 +6,15 @@
     "categories": [
         "ads"
     ],
-    "name": "Rakuten Marketing Europe Ltd.",
-    "runs": [
-        "Rakuten Marketing LLC"
-    ],
-    "address": "71 Queen Victoria Street\n7th Floor\nLondon\nEC4V 4AY\nUnited Kingdom",
-    "email": "rm-privacy@mail.rakuten.com",
+    "address": "c/o Rakuten Affiliate France S.A.S.\n92 rue Réaumur\n75002 Paris\nFrance",
+    "webform": "https://rakutenadvertising.com/legal-notices/privacy-request-forms/",
     "web": "https://rakutenmarketing.com/",
     "sources": [
-        "https://go.rakutenadvertising.com/hubfs/Website-Privacy-Policy-English.pdf"
+        "https://rakutenadvertising.com/privacy-policy/",
+        "https://github.com/datenanfragen/data/pull/3955"
     ],
     "custom-access-template": "access-tracking",
-    "suggested-transport-medium": "email",
-    "quality": "verified"
+    "suggested-transport-medium": "webform",
+    "quality": "verified",
+    "name": "Rakuten Advertising"
 }
