@@ -11,10 +11,11 @@
         "Rakuten Marketing LLC"
     ],
     "address": "71 Queen Victoria Street\n7th Floor\nLondon\nEC4V 4AY\nUnited Kingdom",
-    "email": "rm-privacy@mail.rakuten.com",
+    "webform": "https://rakutenadvertising.com/legal-notices/privacy-request-forms/",
     "web": "https://rakutenmarketing.com/",
     "sources": [
-        "https://go.rakutenadvertising.com/hubfs/Website-Privacy-Policy-English.pdf"
+        "https://go.rakutenadvertising.com/hubfs/Website-Privacy-Policy-English.pdf",
+        "https://github.com/datenanfragen/data/pull/3955"
     ],
     "custom-access-template": "access-tracking",
     "suggested-transport-medium": "email",
