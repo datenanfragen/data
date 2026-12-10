@@ -9,12 +9,16 @@
         "health"
     ],
     "name": "Treatwell DACH GmbH",
-    "address": "Greifswalder Str. 212\n10405 Berlin\nDeutschland",
-    "email": "koenigkunde@treatwell.de",
+    "address": "Greifswalder Straße 212\n10405 Berlin\nDeutschland",
+    "email": "dpo@treatwell.com",
+    "webform": "https://www.treatwell.de/info/fragen-zu-gdpr/",
     "web": "https://www.treatwell.de",
     "sources": [
         "https://www.treatwell.de/info/datenschutz/",
-        "https://github.com/datenanfragen/data/pull/1202"
+        "https://www.treatwell.de/info/impressum/",
+        "https://github.com/datenanfragen/data/pull/1202",
+        "https://github.com/datenanfragen/data/pull/3958"
     ],
+    "suggested-transport-medium": "email",
     "quality": "verified"
 }
