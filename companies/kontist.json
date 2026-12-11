@@ -6,15 +6,18 @@
     "categories": [
         "finance"
     ],
-    "name": "Kontist GmbH",
-    "address": "c/o datenschutz nord GmbH\nKonsul-Smidt-Straße 88\n28217 Bremen\nDeutschland",
-    "phone": "+49 30 31198600",
-    "email": "support@kontist.com",
+    "name": "Shine Germany GmbH",
+    "runs": [
+        "Kontist",
+        "Shine Service GmbH"
+    ],
+    "address": "Boxhagener Straße 77-78\n10245 Berlin\nDeutschland",
+    "email": "dpo@shine.fr",
     "web": "https://kontist.com",
     "sources": [
-        "https://kontist.com/imprint/",
         "https://kontist.com/privacy/",
-        "https://github.com/datenanfragen/data/pull/945"
+        "https://github.com/datenanfragen/data/pull/945",
+        "https://github.com/datenanfragen/data/pull/3960"
     ],
     "required-elements": [
         {
