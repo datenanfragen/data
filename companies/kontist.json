@@ -7,11 +7,14 @@
         "finance"
     ],
     "name": "Shine Germany GmbH",
-    "address": "Boxhagener Straße 77-78\n10245 Berlin",
+    "runs": [
+        "Kontist",
+        "Shine Service GmbH"
+    ],
+    "address": "Boxhagener Straße 77-78\n10245 Berlin\nDeutschland",
     "email": "dpo@shine.fr",
     "web": "https://kontist.com",
     "sources": [
-        "https://kontist.com/imprint/",
         "https://kontist.com/privacy/",
         "https://github.com/datenanfragen/data/pull/945",
         "https://github.com/datenanfragen/data/pull/3960"
@@ -19,7 +22,8 @@
     "required-elements": [
         {
             "desc": "Name",
-            "type": "name"
+            "type": "name",
+            "optional": false
         },
         {
             "desc": "E-Mail-Adresse",
