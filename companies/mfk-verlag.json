@@ -1,0 +1,22 @@
+{
+    "slug": "mfk-verlag",
+    "relevant-countries": [
+        "de"
+    ],
+    "categories": [
+        "commerce",
+        "ads"
+    ],
+    "name": "MFK Mund- und Fußmalende Künstler Verlag GmbH",
+    "address": "pers. z. Hd. Datenschutzbeauftragter\nSchulze-Delitzsch-Straße 13\n70565 Stuttgart\nDeutschland",
+    "phone": "+49 711 7819200",
+    "fax": "+49 711 78192010",
+    "email": "datenschutz@mfk-verlag.de",
+    "web": "https://www.mfk-verlag.de/",
+    "sources": [
+        "https://www.mfk-verlag.de/Datenschutz/",
+        "https://github.com/datenanfragen/data/pull/3964"
+    ],
+    "suggested-transport-medium": "email",
+    "quality": "verified"
+}
