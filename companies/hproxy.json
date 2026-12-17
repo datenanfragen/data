@@ -1,0 +1,15 @@
+{
+    "slug": "hproxy",
+    "relevant-countries": [
+        "all"
+    ],
+    "name": "Obsidian UG (haftungsbeschränkt)",
+    "address": "Obsidian UG (haftungsbeschränkt)\nLeopoldstr. 2-8\n32051 Herford\nDeutschland",
+    "email": "privacy@hproxy.com",
+    "web": "https://hproxy.de/",
+    "suggested-transport-medium": "email",
+    "quality": "verified",
+    "sources": [
+        "https://github.com/datenanfragen/data/pull/3966"
+    ]
+}
