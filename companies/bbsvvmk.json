@@ -1,0 +1,23 @@
+{
+    "slug": "bbsvvmk",
+    "relevant-countries": [
+        "de"
+    ],
+    "categories": [
+        "nonprofit",
+        "ads"
+    ],
+    "name": "Badischer Blinden- und Sehbehindertenverein V.m.K.",
+    "address": "Augartenstr. 55\n68165 Mannheim",
+    "phone": "+49 621 402031",
+    "fax": "+49 621 402304",
+    "email": "info@bbsvvmk.de",
+    "web": "https://bbsvvmk.de/",
+    "sources": [
+        "https://bbsvvmk.de/datenschutz",
+        "https://bbsvvmk.de/impressum",
+        "https://github.com/datenanfragen/data/pull/3963"
+    ],
+    "suggested-transport-medium": "email",
+    "quality": "verified"
+}
