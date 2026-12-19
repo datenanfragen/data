@@ -1,0 +1,9 @@
+{
+    "slug": "marchex",
+    "name": "Marchex",
+    "reason": "gdpr-not-applicable",
+    "sources": [
+        "https://github.com/datenanfragen/data/issues/3970"
+    ],
+    "quality": "obsolete"
+}
