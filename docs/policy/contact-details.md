@@ -9,4 +9,4 @@ When determining which point of contact to use, go through this list in order:
 1. If the privacy policy explicitly says that requests should be sent to a certain contact, we use this contact.
 1. If the privacy policy lists contact details for a privacy/data protection *team*, we use those.
 1. If the privacy policy lists contact details for an *internal* DPO, we use those. Contact details for *external* DPOs should **not** be used unless the privacy policy explicitly says that requests should be sent to them.
-1. If the privacy policy lists no contacts specifically for data protection, we use the official general contact details from the "Controller" section, the legal notice, or the terms of service, and if this doesn't exist either, we use general support contact details.
+1. If the privacy policy lists no applicable contacts specifically for data protection, we use the official general contact details from the "Controller" section, the legal notice, or the terms of service, and if this doesn't exist either, we use general support contact details.

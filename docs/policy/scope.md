@@ -11,7 +11,7 @@ We only accept company records that fit the following criteria:
 
   Here are some examples of companies that don't meet our relevance criterion:
   
-  * We usually don't accept companies that only process data of a very limited number of individuals. This is a fairly weak criterion and there is no hard threshold on how many people need to be affected. You should also keep in mind the context of the data processing when assessing this criterion. For example, a local bakery that offers a newsletter on their website would typically not be in scope. Neither would a small indie game that requires users to register in order to play.
+  * We usually don't accept companies that only process data of a very limited number of individuals. This is a fairly weak criterion and there is no hard threshold on how many people need to be affected. You should also keep in mind the context and size of the target audience of the data processing when assessing this criterion. For example, a local bakery that offers a newsletter on their website would typically not be in scope. Neither would a small indie game that requires users to register in order to play.
   
     One notable exception to this criterion are public bodies, including schools, which will typically be in scope. For example, a small city's tax authority might well process data on fewer people than the indie game, but the data they process is much more severe. There is also typically only one tax authority responsible for a given region, so it doesn't make sense to prioritize "larger" tax authorities.
   * Companies that only target B2B customers are not in scope, unless they also process personal data about a significant number of individuals, for example because they have tens of thousands of employees.
