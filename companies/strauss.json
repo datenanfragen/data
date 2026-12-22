@@ -1,0 +1,22 @@
+{
+    "slug": "strauss",
+    "relevant-countries": [
+        "de",
+        "all"
+    ],
+    "categories": [
+        "commerce"
+    ],
+    "name": "Strauss Deutschland GmbH & Co. KG",
+    "address": "Strauss Deutschland GmbH & Co. KG\nFrankfurter Straße 98-108\n63599 Biebergemünd",
+    "phone": "0176-32572896",
+    "fax": "+49 32 121434755",
+    "email": "modlinger@strauss.de",
+    "web": "https://www.strauss.com/",
+    "sources": [
+        "https://www.strauss.com/de/de/Rechtliches/Datenschutz",
+        "https://github.com/datenanfragen/data/pull/3973"
+    ],
+    "suggested-transport-medium": "email",
+    "quality": "verified"
+}
