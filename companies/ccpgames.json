@@ -6,19 +6,22 @@
     "categories": [
         "entertainment"
     ],
-    "name": "CCP hf.",
+    "name": "Fenris Creations hf.",
     "runs": [
         "EVE Online",
-        "Gunjack",
-        "EVE: Valkyrie",
-        "Sparc"
+        "EVE Galaxy Conquest",
+        "EVE Vanguard",
+        "Sparc",
+        "EVE Frontier",
+        "CARBON"
     ],
-    "address": "Grandagardur 8\n101 Reykjavik\nIceland",
-    "email": "request@privacy.ccpgames.com",
-    "web": "https://www.ccpgames.com/",
+    "address": "Kristinargata 1\n102 Reykjavik\nIceland",
+    "email": "request@privacy.fenris.com",
+    "web": "https://fenris.com/",
     "sources": [
-        "https://www.ccpgames.com/privacy-policy",
-        "https://github.com/datenanfragen/data/issues/131"
+        "https://fenris.com/privacy-policy",
+        "https://github.com/datenanfragen/data/issues/131",
+        "https://github.com/datenanfragen/data/pull/3972"
     ],
     "suggested-transport-medium": "email",
     "quality": "verified"
