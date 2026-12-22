@@ -9,13 +9,15 @@
     "name": "Fenris Creations hf.",
     "runs": [
         "EVE Online",
-        "Gunjack",
-        "EVE: Valkyrie",
-        "Sparc"
+        "EVE Galaxy Conquest",
+        "EVE Vanguard",
+        "Sparc",
+        "EVE Frontier",
+        "CARBON"
     ],
     "address": "Kristinargata 1\n102 Reykjavik\nIceland",
     "email": "request@privacy.fenris.com",
-    "web": "https://www.ccpgames.com/",
+    "web": "https://fenris.com/",
     "sources": [
         "https://fenris.com/privacy-policy",
         "https://github.com/datenanfragen/data/issues/131",
