@@ -8,7 +8,7 @@
     ],
     "name": "Thomann GmbH",
     "address": "Hans-Thomann-Straße 1\n96138 Burgebrach\nDeutschland",
-    "phone": "+49 9546 922366",
+    "phone": "+49 9546 92230",
     "fax": "+49 9546 922324",
     "email": "privacy@thomann.de",
     "web": "https://www.thomann.de",
@@ -17,5 +17,6 @@
         "https://www.thomann.de/de/compinfo_imprint.html",
         "https://github.com/datenanfragen/data/pull/3971"
     ],
+    "suggested-transport-medium": "email",
     "quality": "verified"
 }
