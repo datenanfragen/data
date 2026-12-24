@@ -10,11 +10,12 @@
     "address": "Essener Straße 89\n22419 Hamburg\nDeutschland",
     "phone": "+49 40 537550",
     "fax": "+49 40 53754870",
-    "email": "datenschutz@hermesworld.com",
+    "email": "datenschutz@myhermes.de",
     "web": "https://www.myhermes.de/",
     "sources": [
         "https://www.myhermes.de/datenschutz/",
-        "https://www.myhermes.de/impressum/"
+        "https://www.myhermes.de/impressum/",
+        "https://github.com/datenanfragen/data/pull/3974"
     ],
     "required-elements": [
         {
@@ -26,7 +27,6 @@
             "type": "address"
         }
     ],
-    "needs-id-document": false,
     "suggested-transport-medium": "email",
-    "quality": "tested"
+    "quality": "verified"
 }
