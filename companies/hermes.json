@@ -7,9 +7,8 @@
         "commerce"
     ],
     "name": "Hermes Germany GmbH",
-    "address": "Essener Straße 89\n22419 Hamburg\nDeutschland",
-    "phone": "+49 40 537550",
-    "fax": "+49 40 53754870",
+    "address": "Essener Bogen 1\n22419 Hamburg\nDeutschland",
+    "phone": "+49 40 593551111",
     "email": "datenschutz@myhermes.de",
     "web": "https://www.myhermes.de/",
     "sources": [
@@ -27,6 +26,7 @@
             "type": "address"
         }
     ],
+    "needs-id-document": false,
     "suggested-transport-medium": "email",
     "quality": "verified"
 }
