@@ -1,0 +1,20 @@
+{
+    "slug": "ews-schoenau",
+    "relevant-countries": [
+        "de"
+    ],
+    "name": "EWS Elektrizitätswerke Schönau eG",
+    "address": "Friedrichstraße 53-55\n79677 Schönau im Schwarzwald\nDeutschland",
+    "phone": "+49 7673 88850",
+    "fax": "+49 7673 888519",
+    "email": "datenschutz@ews-schoenau.de",
+    "webform": "https://www.ews-schoenau.de/ews/datenschutz/#layeropen",
+    "web": "https://www.ews-schoenau.de/ews/",
+    "sources": [
+        "https://www.ews-schoenau.de/ews/impressum/",
+        "https://www.ews-schoenau.de/ews/datenschutz/",
+        "https://github.com/datenanfragen/data/pull/3978"
+    ],
+    "suggested-transport-medium": "webform",
+    "quality": "verified"
+}
