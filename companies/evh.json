@@ -1,0 +1,19 @@
+{
+    "slug": "evh",
+    "relevant-countries": [
+        "de"
+    ],
+    "categories": [],
+    "name": "EVH GmbH",
+    "address": "Bornknechtstraße 5\n06108 Halle (Saale)\nDeutschland",
+    "phone": "+49 345 5810",
+    "fax": "+49 345 5811717",
+    "email": "kontakt@evh.de",
+    "web": "https://evh.de/",
+    "sources": [
+        "https://evh.de/datenschutz",
+        "https://evh.de/impressum",
+        "https://github.com/datenanfragen/data/pull/3975"
+    ],
+    "quality": "verified"
+}
