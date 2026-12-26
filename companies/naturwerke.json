@@ -1,0 +1,17 @@
+{
+    "slug": "naturwerke",
+    "relevant-countries": [
+        "de"
+    ],
+    "name": "Naturwerke GmbH",
+    "address": "Postfach 90 01 65\n39133 Magdeburg\nDeutschland",
+    "phone": "+49 211 75610100",
+    "email": "datenschutz@naturwerke.org",
+    "web": "https://www.naturwerke.de/",
+    "sources": [
+        "https://www.naturwerke.de/datenschutz",
+        "https://www.naturwerke.de/impressum",
+        "https://github.com/datenanfragen/data/pull/3977"
+    ],
+    "quality": "verified"
+}
