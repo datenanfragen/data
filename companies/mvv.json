@@ -1,0 +1,18 @@
+{
+    "slug": "mvv",
+    "relevant-countries": [
+        "de"
+    ],
+    "name": "MVV Energie AG",
+    "address": "Luisenring 49\n68159 Mannheim\nDeutschland",
+    "phone": "+49 621 2900",
+    "email": "datenschutz@mvv.de",
+    "web": "https://www.mvv.de/",
+    "sources": [
+        "https://www.mvv.de/datenschutz",
+        "https://www.mvv.de/impressum",
+        "https://github.com/datenanfragen/data/pull/3976"
+    ],
+    "suggested-transport-medium": "email",
+    "quality": "verified"
+}
