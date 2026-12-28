@@ -1,0 +1,30 @@
+{
+    "slug": "bike24",
+    "relevant-countries": [
+        "de",
+        "at",
+        "es",
+        "fr",
+        "it",
+        "be",
+        "lu",
+        "nl",
+        "pl",
+        "dk",
+        "si",
+        "ie",
+        "fi"
+    ],
+    "name": "Bike24 GmbH",
+    "address": "Breitscheidstr. 40\n01237 Dresden\nDeutschland",
+    "phone": "+49 351 4174970",
+    "email": "datenschutz@bike24.net",
+    "web": "https://www.bike24.de",
+    "sources": [
+        "https://www.bike24.de/impressum.html",
+        "https://www.bike24.de/datenschutz.html",
+        "https://github.com/datenanfragen/data/pull/3979"
+    ],
+    "suggested-transport-medium": "email",
+    "quality": "verified"
+}
