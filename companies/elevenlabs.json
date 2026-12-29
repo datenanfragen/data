@@ -1,0 +1,20 @@
+{
+    "slug": "elevenlabs",
+    "relevant-countries": [
+        "all"
+    ],
+    "name": "ElevenLabs Poland sp. z o.o.",
+    "runs": [
+        "ElevenLabs"
+    ],
+    "address": "Plac Marszałka Józefa Piłsudskiego 8\n00-073 Warsaw\nPoland",
+    "email": "dpo@elevenlabs.io",
+    "webform": "https://help.elevenlabs.io/hc/en-us/requests/new?ticket_form_id=25300656511761",
+    "web": "https://elevenlabs.io/",
+    "sources": [
+        "https://elevenlabs.io/privacy-policy/eea-uk-switzerland",
+        "https://elevenlabs.io/privacy-policy"
+    ],
+    "suggested-transport-medium": "email",
+    "quality": "scraped"
+}
