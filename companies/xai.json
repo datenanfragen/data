@@ -1,0 +1,25 @@
+{
+    "slug": "xai",
+    "relevant-countries": [
+        "all"
+    ],
+    "name": "SpaceX Super Intelligence LLC",
+    "runs": [
+        "Grok",
+        "xAI"
+    ],
+    "address": "c/o Lionheart Squared (Europe) Ltd\n2 Pembroke House\nUpper Pembroke Street 28-32\nDublin\nD02 EK84\nIreland",
+    "email": "privacy@x.ai",
+    "webform": "https://x.ai/privacy-portal/",
+    "web": "https://spacexsi.com/",
+    "sources": [
+        "https://spacexsi.com/legal/privacy-policy",
+        "https://spacexsi.com/legal/europe-privacy-policy-addendum"
+    ],
+    "suggested-transport-medium": "email",
+    "comments": [
+        "The address is that of the EU contact (Lionheart Squared), which can also be reached at xai@lionheartsquared.eu.",
+        "The use of Grok on X is covered by the privacy policy of X."
+    ],
+    "quality": "scraped"
+}
