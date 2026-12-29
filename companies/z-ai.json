@@ -1,0 +1,18 @@
+{
+    "slug": "z-ai",
+    "relevant-countries": [
+        "all"
+    ],
+    "name": "JINGSHENG HENGXING TECHNOLOGY PTE. LTD.",
+    "runs": [
+        "Z.ai"
+    ],
+    "address": "10 Anson Road\n#26-03 International Plaza\nSingapore 079903\nSingapore",
+    "email": "user_feedback@z.ai",
+    "web": "https://z.ai/",
+    "sources": [
+        "https://docs.z.ai/legal-agreement/privacy-policy"
+    ],
+    "suggested-transport-medium": "email",
+    "quality": "scraped"
+}
