@@ -1,0 +1,22 @@
+{
+    "slug": "black-forest-labs",
+    "relevant-countries": [
+        "all"
+    ],
+    "name": "BFL GmbH",
+    "runs": [
+        "Black Forest Labs",
+        "FLUX"
+    ],
+    "address": "Ingeborg-Krummer-Schroth-Straße 18\n79106 Freiburg im Breisgau\nGermany",
+    "email": "privacy@blackforestlabs.ai",
+    "web": "https://bfl.ai/",
+    "sources": [
+        "https://bfl.ai/legal/privacy-policy"
+    ],
+    "suggested-transport-medium": "email",
+    "comments": [
+        "DPO: dpo@blackforestlabs.ai"
+    ],
+    "quality": "scraped"
+}
