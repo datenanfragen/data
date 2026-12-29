@@ -1,0 +1,23 @@
+{
+    "slug": "moonshot-ai",
+    "relevant-countries": [
+        "all"
+    ],
+    "name": "NOVASCENT PRIVATE LIMITED",
+    "runs": [
+        "Kimi",
+        "Moonshot AI"
+    ],
+    "address": "c/o EDPO\nGround Floor\n71 Lower Baggot Street\nDublin 2\nD02 P593\nIreland",
+    "email": "governance@moonshot.ai",
+    "webform": "https://edpo.com/gdpr-data-request/",
+    "web": "https://www.kimi.ai/",
+    "sources": [
+        "https://platform.kimi.ai/docs/agreement/userprivacy"
+    ],
+    "suggested-transport-medium": "email",
+    "comments": [
+        "The address and web form are those of the EU representative (EDPO)."
+    ],
+    "quality": "scraped"
+}
