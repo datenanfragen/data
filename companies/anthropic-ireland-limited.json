@@ -1,0 +1,22 @@
+{
+    "slug": "anthropic-ireland-limited",
+    "relevant-countries": [
+        "all"
+    ],
+    "name": "Anthropic Ireland, Limited",
+    "runs": [
+        "Claude",
+        "Claude Code"
+    ],
+    "address": "6th Floor, South Bank House\nBarrow Street\nDublin 4\nD04 TR29\nIreland",
+    "email": "privacy@anthropic.com",
+    "web": "https://www.anthropic.com/",
+    "sources": [
+        "https://www.anthropic.com/legal/privacy"
+    ],
+    "suggested-transport-medium": "email",
+    "comments": [
+        "DPO: dpo@anthropic.com"
+    ],
+    "quality": "scraped"
+}
