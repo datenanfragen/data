@@ -1,0 +1,23 @@
+{
+    "slug": "deepseek",
+    "relevant-countries": [
+        "all"
+    ],
+    "name": "Hangzhou DeepSeek Artificial Intelligence Co., Ltd.",
+    "runs": [
+        "DeepSeek"
+    ],
+    "address": "c/o Prighter EU Rep GmbH\nSchellinggasse 3/10\n1010 Vienna\nAustria",
+    "email": "privacy@deepseek.com",
+    "web": "https://www.deepseek.com/",
+    "sources": [
+        "https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html",
+        "https://app.prighter.com/portal/deepseek"
+    ],
+    "suggested-transport-medium": "email",
+    "comments": [
+        "The address is that of the EU representative (Prighter). Letters to Prighter should include the subject 'ID-17162496076'.",
+        "The EU representative can also be contacted at rep_deepseek@prighter.com, using the subject 'Data Subject Request'."
+    ],
+    "quality": "scraped"
+}
