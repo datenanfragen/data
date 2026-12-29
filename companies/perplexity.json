@@ -1,0 +1,23 @@
+{
+    "slug": "perplexity",
+    "relevant-countries": [
+        "all"
+    ],
+    "name": "Perplexity AI, Inc.",
+    "runs": [
+        "Perplexity",
+        "Comet"
+    ],
+    "address": "c/o VeraSafe Ireland Ltd.\nUnit 3D North Point House\nNorth Point Business Park\nNew Mallow Road\nCork\nT23 AT2P\nIreland",
+    "email": "experts@verasafe.com",
+    "webform": "https://perplexity.typeform.com/datarequest",
+    "web": "https://www.perplexity.ai/",
+    "sources": [
+        "https://www.perplexity.ai/hub/legal/privacy-notice"
+    ],
+    "suggested-transport-medium": "webform",
+    "comments": [
+        "The address and email are those of VeraSafe, the EU representative and data protection officer. Perplexity asks for requests to be submitted through its web form."
+    ],
+    "quality": "scraped"
+}
