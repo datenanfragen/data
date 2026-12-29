@@ -1,0 +1,25 @@
+{
+    "slug": "mistral-ai",
+    "relevant-countries": [
+        "all"
+    ],
+    "name": "Mistral AI",
+    "runs": [
+        "Vibe",
+        "Le Chat",
+        "Mistral AI Studio"
+    ],
+    "address": "15 rue des Halles\n75001 Paris\nFrance",
+    "email": "privacy@mistral.ai",
+    "webform": "https://mistral.ai/en/contact",
+    "web": "https://mistral.ai/",
+    "sources": [
+        "https://legal.mistral.ai/terms/privacy-policy",
+        "https://legal.mistral.ai/terms/data-processing-addendum"
+    ],
+    "suggested-transport-medium": "webform",
+    "comments": [
+        "The privacy policy only lists the web form ('Privacy Requests') and letters as contacts. The email address is from the data processing addendum for business customers."
+    ],
+    "quality": "scraped"
+}
