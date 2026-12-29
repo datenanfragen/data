@@ -1,0 +1,21 @@
+{
+    "slug": "aleph-alpha",
+    "relevant-countries": [
+        "all"
+    ],
+    "name": "Aleph Alpha GmbH",
+    "runs": [
+        "Aleph Alpha"
+    ],
+    "address": "Speyerer Straße 14\n69115 Heidelberg\nGermany",
+    "email": "privacy@aleph-alpha.com",
+    "web": "https://aleph-alpha.com/",
+    "sources": [
+        "https://aleph-alpha.com/en/privacy/"
+    ],
+    "suggested-transport-medium": "email",
+    "comments": [
+        "DPO: dsb@freshcompliance.de"
+    ],
+    "quality": "scraped"
+}
