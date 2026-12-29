@@ -1,0 +1,22 @@
+{
+    "slug": "hugging-face",
+    "relevant-countries": [
+        "all"
+    ],
+    "name": "Hugging Face, SAS",
+    "runs": [
+        "Hugging Face",
+        "HuggingChat"
+    ],
+    "address": "9 rue des Colonnes\n75002 Paris\nFrance",
+    "email": "privacy@huggingface.co",
+    "web": "https://huggingface.co/",
+    "sources": [
+        "https://huggingface.co/privacy"
+    ],
+    "suggested-transport-medium": "email",
+    "comments": [
+        "The privacy policy names Hugging Face, Inc. (USA) as the company collecting the data. Hugging Face, SAS is its main establishment in the EU."
+    ],
+    "quality": "scraped"
+}
