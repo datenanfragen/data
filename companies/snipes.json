@@ -1,0 +1,22 @@
+{
+    "slug": "snipes",
+    "relevant-countries": [
+        "de"
+    ],
+    "categories": [
+        "commerce"
+    ],
+    "name": "SNIPES SE",
+    "address": "Schanzenstraße 41 \n51063 Köln\nDeutschland",
+    "phone": "+49 221 977790",
+    "fax": "+49 221 97779100",
+    "email": "dsb@snipes.com",
+    "web": "https://www.snipes.com",
+    "sources": [
+        "https://www.snipes.com/de-de/dataprotection",
+        "https://www.snipes.com/de-de/imprint",
+        "https://github.com/datenanfragen/data/pull/3954"
+    ],
+    "suggested-transport-medium": "email",
+    "quality": "verified"
+}
