@@ -1,0 +1,18 @@
+{
+    "slug": "volksbund-deutsche-kriegsgraeberfuersorge",
+    "relevant-countries": [
+        "de"
+    ],
+    "categories": [
+        "ads"
+    ],
+    "name": "Volksbund Deutsche Kriegsgräberfürsorge",
+    "address": "Sonnenhalde 1\n34266 Niestetal",
+    "email": "info@volksbund.de",
+    "sources": [
+        "Brief",
+        "https://github.com/datenanfragen/data/pull/3952"
+    ],
+    "suggested-transport-medium": "email",
+    "quality": "verified"
+}
